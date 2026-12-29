@@ -1,0 +1,6 @@
+{
+  "name": "Marcelo Brandão · Corretor de Imóveis em Sobral",
+  "description": "Transformo oportunidades em conquistas. Compra, aluguel, venda e bairros planejados em Sobral-CE com Marcelo Brandão (CRECI 29914F).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
